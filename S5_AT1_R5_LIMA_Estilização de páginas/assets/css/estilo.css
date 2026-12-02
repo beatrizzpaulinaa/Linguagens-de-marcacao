@@ -50,12 +50,6 @@ text-align: center;
 padding: 60px 20px;
 }
 
-.banner h2 {
-color: #102a43;
-font-size: 32px;
-margin-bottom: 10px;
-}
-
 /* Seções */
 section {
 padding: 40px 8%;
@@ -63,7 +57,6 @@ padding: 40px 8%;
 
 section h2 {
 text-align: center;
-color: #102a43;
 margin-bottom: 25px;
 }
 
