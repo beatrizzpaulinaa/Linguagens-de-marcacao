@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Configurações gerais */
 * {
     box-sizing: border-box;
@@ -79,3 +80,161 @@ th, td {
 }
 
 /**/
+=======
+/* ==================================================
+PROJETO: SPORT MAIS - CATÁLOGO DE ARTIGOS ESPORTIVOS
+FOLHA DE ESTILOS CSS
+================================================== */
+
+/* Configuração geral da página */
+body {
+  background-color: #151414;
+  color: #f7f7f7;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+/* Configuração dos títulos */
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 17px;
+  margin-top: 25px;
+  margin-bottom: 5px;
+}
+
+h4 {
+  font-size: 15px;
+}
+
+/* Estilização das linhas divisórias */
+hr {
+  border: 0;
+  height: 2px;
+  background-color: #fad783e3;
+  margin: 20px 0;
+}
+
+/* Destaque dos textos importantes */
+strong {
+  color: #e9a766;
+}
+
+/* Preços antigos riscados */
+del {
+  color: #f95a5a;
+}
+
+/* Espaçamento das seções */
+section {
+  margin-bottom: 25px;
+}
+
+/* Espaçamento dos produtos */
+.produto {
+  margin-bottom: 25px;
+}
+
+/* ESTILIZAÇÃO DAS TABELAS (TEMA ESCURO UNIFICADO) */
+table {
+  width: 100%;
+  max-width: 900px;
+  border-collapse: collapse;
+  margin: 10px 0 25px 0;
+  background-color: #060303;
+  font-size: 14px;
+}
+
+/* Título da tabela */
+caption {
+  padding: 8px;
+  font-weight: bold;
+  color: #141212;
+  text-align: left;
+  font-size: 13px;
+}
+
+/* Formatação das células */
+th, td {
+  border: 1px solid #1a1814;
+  padding: 12px 15px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Cabeçalho das tabelas e título do produto na linha */
+thead th {
+  background-color: #ebb495f1;
+  color: #0b0707;
+  font-weight: bold;
+}
+
+tbody th {
+  background-color: #25252b;
+  color: #ffffff;
+}
+
+/* Linhas alternadas */
+tbody tr:nth-child(even) {
+  background-color: #f7f7f9;
+}
+
+/* Destaque suave ao passar o mouse */
+tbody tr:hover {
+  background-color: #202029;
+}
+
+
+/* Rodapé das tabelas (caso use tfoot) */
+tfoot td {
+  background-color: #985f5c;
+  font-weight: bold;
+}
+
+/* ==================================================
+LISTAS E RODAPÉ
+================================================== */
+li {
+  margin: 7px 0;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+dd {
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #d4b48f;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Ajuste das tabelas para telas menores */
+@media (max-width: 700px) {
+  section {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  body {
+    margin: 10px;
+  }
+}
+>>>>>>> 6927b96bbef7c41ffb5f0e70ec28faee381b8a0f
