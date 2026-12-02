@@ -1,0 +1,81 @@
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blanchedalmond
+    color(srgb rgb(218, 215, 163) rgb(228, 198, 159) rgb(218, 205, 121));
+}
+
+/* Cabeçalho */
+header {
+    background-color: beige;
+    color:darkgoldenrod;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+/* Conteúdo principal */
+main {
+    width: 90%;
+    max-width: 110px;
+    margin: auto;
+}
+
+/* Seções */
+section {
+    background-color: azure;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+h2 {
+    color:blanchedalmond;
+    border-bottom: 2px solid rgba(226, 213, 113, 0.2);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color:rgb(196, 128, 128);
+}
+
+/* Listas */
+li {
+    margin: 8px 0;
+}
+dt {
+    font-weight: bold;
+    color:black;
+    margin-top: 12px;
+}
+dd {
+    margin-bottom: 10px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background-color: antiquewhite;
+}
+
+/* Células */
+th, td {
+    border: 1px;
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+/**/
