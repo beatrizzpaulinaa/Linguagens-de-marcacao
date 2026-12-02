@@ -1,0 +1,334 @@
+/* ==========================================================================
+   ESTILOS GERAIS E PERSONALIZAÇÃO DE BACKGROUND E FONTES
+   ========================================================================== */
+:root {
+    --cor-fundo-escuro: #090b10;
+    --cor-card: #121622;
+    --cor-borda: #262f45;
+    --cor-primaria-neon: #00f0ff;
+    --cor-secundaria-neon: #8a2be2;
+    --cor-texto-principal: #e6ecf5;
+    --cor-texto-secundario: #9aa5b8;
+    --cor-alerta: #ff3366;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--cor-texto-principal);
+    /* Background moderno com gradiente radial e padrão sutil de grade gamer */
+    background-color: var(--cor-fundo-escuro);
+    background-image: 
+        radial-gradient(circle at 15% 15%, rgba(138, 43, 226, 0.18), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(0, 240, 255, 0.15), transparent 40%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 30px 30px, 30px 30px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   CABEÇALHO E TIPOGRAFIA
+   ========================================================================== */
+.cabecalho-principal {
+    background: rgba(18, 22, 34, 0.9);
+    border-bottom: 2px solid var(--cor-primaria-neon);
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 25px rgba(0, 240, 255, 0.12);
+}
+
+h1, h2, legend {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.destaque-neon {
+    color: var(--cor-primaria-neon);
+    text-shadow: 0 0 12px rgba(0, 240, 255, 0.6);
+}
+
+.subtitulo {
+    color: var(--cor-texto-secundario);
+    font-size: 1.2rem;
+    margin-top: 0.4rem;
+}
+
+.menu-navegacao {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.menu-navegacao a {
+    color: var(--cor-texto-principal);
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.menu-navegacao a:hover {
+    color: var(--cor-fundo-escuro);
+    background-color: var(--cor-primaria-neon);
+    box-shadow: 0 0 12px var(--cor-primaria-neon);
+}
+
+/* ==========================================================================
+   SEÇÕES E MANIPULAÇÃO DE TEXTO
+   ========================================================================== */
+main {
+    padding: 2.5rem 0;
+}
+
+.secao-intro {
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-left: 4px solid var(--cor-secundaria-neon);
+    border-radius: 8px;
+    padding: 1.8rem;
+    margin-bottom: 2.5rem;
+}
+
+.secao-intro h2 {
+    font-size: 1.5rem;
+    color: var(--cor-primaria-neon);
+    margin-bottom: 0.8rem;
+}
+
+mark {
+    background-color: rgba(0, 240, 255, 0.2);
+    color: var(--cor-primaria-neon);
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   FORMULÁRIO, FIELDSET E CONTROLES
+   ========================================================================== */
+.secao-formulario h2 {
+    font-size: 1.7rem;
+    margin-bottom: 0.4rem;
+}
+
+.descricao-form {
+    color: var(--cor-texto-secundario);
+    margin-bottom: 1.8rem;
+}
+
+fieldset {
+    background-color: var(--cor-card);
+    border: 1px solid var(--cor-borda);
+    border-radius: 10px;
+    padding: 1.8rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+legend {
+    background: linear-gradient(90deg, var(--cor-secundaria-neon), #4b1d7a);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--cor-primaria-neon);
+}
+
+.grupo-campo {
+    margin-bottom: 1.2rem;
+}
+
+.grupo-campo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: var(--cor-texto-principal);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #0b0e17;
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    color: #ffffff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.05rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--cor-primaria-neon);
+    box-shadow: 0 0 8px rgba(0, 240, 255, 0.35);
+}
+
+/* Radio e Checkbox */
+.grupo-opcoes {
+    margin-bottom: 1.5rem;
+}
+
+.titulo-grupo {
+    color: var(--cor-primaria-neon);
+    margin-bottom: 0.6rem;
+    font-size: 1.15rem;
+}
+
+.opcao-inline {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--cor-primaria-neon);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   BOTÕES (UPLOAD, RESET E SOLICITAR ORÇAMENTO)
+   ========================================================================== */
+.input-arquivo-oculto {
+    display: none;
+}
+
+.controle-arquivo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.btn-upload {
+    background-color: #1e2638;
+    color: var(--cor-primaria-neon);
+    border: 1px dashed var(--cor-primaria-neon);
+    padding: 0.65rem 1.2rem;
+    border-radius: 6px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-upload:hover {
+    background-color: rgba(0, 240, 255, 0.15);
+}
+
+.texto-arquivo {
+    font-size: 0.95rem;
+    color: var(--cor-texto-secundario);
+    font-style: italic;
+}
+
+.barra-acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.btn-reset,
+.btn-orcamento {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.9rem 1.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-reset {
+    background-color: transparent;
+    color: var(--cor-texto-secundario);
+    border: 1px solid var(--cor-borda);
+}
+
+.btn-reset:hover {
+    border-color: var(--cor-alerta);
+    color: var(--cor-alerta);
+}
+
+.btn-orcamento {
+    background: linear-gradient(135deg, var(--cor-primaria-neon), #0099cc);
+    color: #05070a;
+    border: none;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+}
+
+.btn-orcamento:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.75);
+}
+
+/* ==========================================================================
+   RODAPÉ E RESPONSIVIDADE
+   ========================================================================== */
+.rodape {
+    text-align: center;
+    padding: 2rem 0;
+    border-top: 1px solid var(--cor-borda);
+    background-color: #07090d;
+    color: var(--cor-texto-secundario);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 650px) {
+    .grupo-campo-duplo {
+        grid-template-columns: 1fr;
+    }
+    .barra-acoes {
+        flex-direction: column;
+    }
+    .btn-reset, .btn-orcamento {
+        width: 100%;
+    }
+}
